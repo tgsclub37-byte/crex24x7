@@ -9,6 +9,8 @@ const features = [
     ),
     title: "Lightning Fast",
     desc: "Optimized performance with sub-second response times across all platforms.",
+    color: "text-indigo-600",
+    bg: "bg-indigo-50",
   },
   {
     icon: (
@@ -18,6 +20,8 @@ const features = [
     ),
     title: "Enterprise Security",
     desc: "Bank-grade encryption and security protocols to protect your data 24/7.",
+    color: "text-cyan-600",
+    bg: "bg-cyan-50",
   },
   {
     icon: (
@@ -27,6 +31,8 @@ const features = [
     ),
     title: "Global Reach",
     desc: "Deployed across 30+ regions worldwide for minimal latency everywhere.",
+    color: "text-purple-600",
+    bg: "bg-purple-50",
   },
   {
     icon: (
@@ -36,6 +42,8 @@ const features = [
     ),
     title: "24/7 Support",
     desc: "Round-the-clock dedicated support from our expert engineering team.",
+    color: "text-emerald-600",
+    bg: "bg-emerald-50",
   },
 ];
 
@@ -53,27 +61,27 @@ export default function About() {
   }, []);
 
   return (
-    <section id="about" className="relative py-24 sm:py-32 bg-dark overflow-hidden">
+    <section id="about" className="relative py-24 sm:py-32 bg-white overflow-hidden">
       {/* Decorative */}
-      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
-      <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary/5 rounded-full blur-[100px]" />
+      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-indigo-200 to-transparent" />
+      <div className="absolute -top-40 -right-40 w-80 h-80 bg-indigo-50 rounded-full blur-[100px]" />
 
       <div ref={ref} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left: Text */}
           <div className={`${visible ? "animate-slide-in-left" : "opacity-0"}`}>
-            <span className="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-widest text-accent bg-accent/10 rounded-full mb-4">
+            <span className="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-widest text-accent bg-cyan-50 rounded-full mb-4">
               About Us
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">
               We Build the{" "}
-              <span className="bg-gradient-to-r from-primary-light to-accent bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
                 Technology
               </span>{" "}
               That Drives Growth
             </h2>
-            <p className="mt-6 text-gray-400 text-lg leading-relaxed">
-              At Crex24x7, we combine deep expertise in software engineering,
+            <p className="mt-6 text-slate-500 text-lg leading-relaxed">
+              At ApeX Enterprise, we combine deep expertise in software engineering,
               cloud infrastructure, and data analytics to deliver solutions that
               scale with your ambitions. Our team of 200+ engineers works
               around the clock to ensure your digital ecosystem runs flawlessly.
@@ -87,7 +95,7 @@ export default function About() {
               </a>
               <a
                 href="#contact"
-                className="px-6 py-3 text-sm font-semibold text-gray-300 hover:text-white border border-white/10 hover:border-white/20 rounded-lg transition-all"
+                className="px-6 py-3 text-sm font-semibold text-slate-600 hover:text-primary border border-slate-200 hover:border-indigo-200 rounded-lg transition-all hover:bg-indigo-50"
               >
                 Contact Us
               </a>
@@ -99,14 +107,14 @@ export default function About() {
             {features.map((f, i) => (
               <div
                 key={f.title}
-                className="group p-6 rounded-2xl bg-white/[0.03] border border-white/[0.06] hover:bg-white/[0.06] hover:border-primary/30 transition-all duration-300 hover:-translate-y-1"
+                className="group p-6 rounded-2xl bg-white border border-slate-100 shadow-sm hover:shadow-md hover:border-indigo-100 transition-all duration-300 hover:-translate-y-1"
                 style={{ animationDelay: `${i * 0.15}s` }}
               >
-                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center text-primary-light group-hover:text-accent transition-colors mb-4">
+                <div className={`w-12 h-12 rounded-xl ${f.bg} flex items-center justify-center ${f.color} mb-4`}>
                   {f.icon}
                 </div>
-                <h3 className="text-lg font-semibold text-white mb-2">{f.title}</h3>
-                <p className="text-sm text-gray-400 leading-relaxed">{f.desc}</p>
+                <h3 className="text-lg font-semibold text-slate-800 mb-2">{f.title}</h3>
+                <p className="text-sm text-slate-500 leading-relaxed">{f.desc}</p>
               </div>
             ))}
           </div>

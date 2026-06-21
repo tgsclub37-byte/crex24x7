@@ -14,7 +14,7 @@ export default function App() {
   const [showPrivacy, setShowPrivacy] = useState(false);
 
   return (
-    <div className="min-h-screen bg-dark text-white">
+    <div className="min-h-screen bg-white text-slate-800">
       <Navbar />
       <Hero />
       <About />

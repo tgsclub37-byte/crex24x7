@@ -46,23 +46,23 @@ const sections = [
   },
   {
     title: "6. Your Rights & Choices",
-    content: `Depending on your jurisdiction, you may have the following rights:\n\n• **Access:** Request a copy of the personal data we hold about you.\n• **Correction:** Request correction of inaccurate or incomplete data.\n• **Deletion:** Request deletion of your personal data ("Right to be Forgotten").\n• **Portability:** Request your data in a structured, machine-readable format.\n• **Restriction:** Request restriction of processing in certain circumstances.\n• **Objection:** Object to processing based on legitimate interests or direct marketing.\n• **Withdraw Consent:** Withdraw consent at any time where processing is based on consent.\n\nTo exercise any of these rights, please contact us at privacy@crex24x7.com. We will respond within 30 days.`,
+    content: `Depending on your jurisdiction, you may have the following rights:\n\n• **Access:** Request a copy of the personal data we hold about you.\n• **Correction:** Request correction of inaccurate or incomplete data.\n• **Deletion:** Request deletion of your personal data ("Right to be Forgotten").\n• **Portability:** Request your data in a structured, machine-readable format.\n• **Restriction:** Request restriction of processing in certain circumstances.\n• **Objection:** Object to processing based on legitimate interests or direct marketing.\n• **Withdraw Consent:** Withdraw consent at any time where processing is based on consent.\n\nTo exercise any of these rights, please contact us at usework877@gmail.com. We will respond within 30 days.`,
   },
   {
     title: "7. International Data Transfers",
-    content: `Crex24x7 operates globally. Your data may be transferred to and processed in countries other than your country of residence, including the United States.\n\nWe ensure appropriate safeguards for international transfers through:\n\n• **Standard Contractual Clauses (SCCs)** approved by the European Commission.\n• **Data Processing Agreements (DPAs)** with all sub-processors.\n• **Adequacy decisions** where applicable.\n• **Certification frameworks** such as the EU-US Data Privacy Framework.\n\nBy using our Services, you consent to the transfer of your data to these jurisdictions.`,
+    content: `ApeX Enterprise operates globally. Your data may be transferred to and processed in countries other than your country of residence, including India.\n\nWe ensure appropriate safeguards for international transfers through:\n\n• **Standard Contractual Clauses (SCCs)** approved by the European Commission.\n• **Data Processing Agreements (DPAs)** with all sub-processors.\n• **Adequacy decisions** where applicable.\n• **Certification frameworks** such as the EU-US Data Privacy Framework.\n\nBy using our Services, you consent to the transfer of your data to these jurisdictions.`,
   },
   {
     title: "8. Children's Privacy",
-    content: `Our Services are not directed to individuals under the age of 16. We do not knowingly collect personal information from children under 16. If we become aware that we have collected data from a child under 16 without parental consent, we will take steps to delete that information promptly.\n\nIf you are a parent or guardian and believe your child has provided us with personal information, please contact us at privacy@crex24x7.com.`,
+    content: `Our Services are not directed to individuals under the age of 16. We do not knowingly collect personal information from children under 16. If we become aware that we have collected data from a child under 16 without parental consent, we will take steps to delete that information promptly.\n\nIf you are a parent or guardian and believe your child has provided us with personal information, please contact us at usework877@gmail.com.`,
   },
   {
     title: "9. California Privacy Rights (CCPA)",
-    content: `If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA):\n\n• **Right to Know:** Request disclosure of the categories and specific pieces of personal information collected.\n• **Right to Delete:** Request deletion of personal information collected.\n• **Right to Opt-Out:** Opt out of the sale of personal information (we do not sell personal data).\n• **Non-Discrimination:** We will not discriminate against you for exercising your CCPA rights.\n\nTo submit a CCPA request, email us at privacy@crex24x7.com or call +1 (888) 247-CREX. We will verify your identity before processing your request.`,
+    content: `If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA):\n\n• **Right to Know:** Request disclosure of the categories and specific pieces of personal information collected.\n• **Right to Delete:** Request deletion of personal information collected.\n• **Right to Opt-Out:** Opt out of the sale of personal information (we do not sell personal data).\n• **Non-Discrimination:** We will not discriminate against you for exercising your CCPA rights.\n\nTo submit a CCPA request, email us at usework877@gmail.com or call +91 9643722051. We will verify your identity before processing your request.`,
   },
   {
     title: "10. GDPR Compliance",
-    content: `For users in the European Economic Area (EEA), United Kingdom, and Switzerland, we comply with the General Data Protection Regulation (GDPR):\n\n• **Legal Basis:** We process data based on consent, contract performance, legal obligation, or legitimate interest.\n• **Data Protection Officer:** You may contact our DPO at dpo@crex24x7.com.\n• **Supervisory Authority:** You have the right to lodge a complaint with your local data protection authority.\n• **Data Processing Records:** We maintain records of all processing activities as required by Article 30.\n\nCrex24x7 acts as a Data Controller for account and billing data, and as a Data Processor for customer data processed through our Services.`,
+    content: `For users in the European Economic Area (EEA), United Kingdom, and Switzerland, we comply with the General Data Protection Regulation (GDPR):\n\n• **Legal Basis:** We process data based on consent, contract performance, legal obligation, or legitimate interest.\n• **Data Protection Officer:** You may contact our DPO at usework877@gmail.com.\n• **Supervisory Authority:** You have the right to lodge a complaint with your local data protection authority.\n• **Data Processing Records:** We maintain records of all processing activities as required by Article 30.\n\nApeX Enterprise acts as a Data Controller for account and billing data, and as a Data Processor for customer data processed through our Services.`,
   },
   {
     title: "11. Third-Party Links & Services",
@@ -74,7 +74,7 @@ const sections = [
   },
   {
     title: "13. Contact Us",
-    content: `If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us:\n\nCrex24x7 — Privacy Team\nEmail: privacy@crex24x7.com\nPhone: +1 (888) 247-CREX\nAddress: 100 Technology Drive, Suite 400, San Francisco, CA 94105, USA\n\nData Protection Officer: dpo@crex24x7.com\n\nWe are committed to resolving any privacy concerns promptly and transparently.`,
+    content: `If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us:\n\nApeX Enterprise — Privacy Team\nEmail: usework877@gmail.com\nPhone: +91 9643722051\nAddress: 3, H Block, Khureji Khas, Krishna Nagar, New Delhi, East Delhi – 110051\n\nWe are committed to resolving any privacy concerns promptly and transparently.`,
   },
 ];
 
@@ -99,24 +99,23 @@ export default function PrivacyPolicy({ open, onClose }: Props) {
       />
 
       {/* Modal */}
-      <div className="relative z-10 w-full max-w-4xl mx-4 my-6 sm:my-10 max-h-[90vh] overflow-y-auto rounded-3xl bg-dark-light border border-white/[0.08] shadow-2xl shadow-black/50 custom-scrollbar">
+      <div className="relative z-10 w-full max-w-4xl mx-4 my-6 sm:my-10 max-h-[90vh] overflow-y-auto rounded-3xl bg-white border border-slate-200 shadow-2xl shadow-black/20 custom-scrollbar">
         {/* Header */}
-        <div className="sticky top-0 z-20 bg-dark-light/95 backdrop-blur-xl border-b border-white/[0.06] px-6 sm:px-10 py-6 flex items-center justify-between rounded-t-3xl">
+        <div className="sticky top-0 z-20 bg-white/95 backdrop-blur-xl border-b border-slate-100 px-6 sm:px-10 py-6 flex items-center justify-between rounded-t-3xl">
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold text-sm">
-                C
-              </div>
-              <span className="text-lg font-bold text-white">
-                crex<span className="text-accent">24x7</span>
-              </span>
+              <img
+                src="/apex-logo.png"
+                alt="ApeX Enterprise Logo"
+                className="h-8 w-auto object-contain"
+              />
             </div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white">Privacy Policy</h2>
-            <p className="text-sm text-gray-500 mt-1">Last updated: January 15, 2026</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">Privacy Policy</h2>
+            <p className="text-sm text-slate-400 mt-1">Last updated: January 15, 2026</p>
           </div>
           <button
             onClick={onClose}
-            className="w-10 h-10 rounded-xl bg-white/[0.05] border border-white/[0.08] flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/[0.1] transition-all shrink-0"
+            className="w-10 h-10 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-slate-500 hover:text-slate-800 hover:bg-slate-200 transition-all shrink-0"
             aria-label="Close"
           >
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -128,9 +127,9 @@ export default function PrivacyPolicy({ open, onClose }: Props) {
         {/* Content */}
         <div className="px-6 sm:px-10 py-8 space-y-8">
           {/* Intro */}
-          <div className="p-5 rounded-2xl bg-accent/5 border border-accent/10">
-            <p className="text-sm text-gray-300 leading-relaxed">
-              At Crex24x7, we are committed to protecting your privacy and ensuring the security of
+          <div className="p-5 rounded-2xl bg-indigo-50 border border-indigo-100">
+            <p className="text-sm text-slate-600 leading-relaxed">
+              At ApeX Enterprise, we are committed to protecting your privacy and ensuring the security of
               your personal information. This Privacy Policy explains how we collect, use, disclose,
               and safeguard your information when you use our website, products, and services.
               Please read this policy carefully to understand our practices regarding your data.
@@ -138,11 +137,11 @@ export default function PrivacyPolicy({ open, onClose }: Props) {
           </div>
 
           {/* Table of Contents */}
-          <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/[0.06]">
-            <h3 className="text-sm font-semibold text-white mb-3 uppercase tracking-wider">Table of Contents</h3>
+          <div className="p-5 rounded-2xl bg-slate-50 border border-slate-100">
+            <h3 className="text-sm font-semibold text-slate-800 mb-3 uppercase tracking-wider">Table of Contents</h3>
             <div className="grid sm:grid-cols-2 gap-1">
               {sections.map((s, i) => (
-                <p key={i} className="text-sm text-gray-500 hover:text-primary-light transition-colors cursor-default py-0.5">
+                <p key={i} className="text-sm text-slate-500 hover:text-primary transition-colors cursor-default py-0.5">
                   {s.title}
                 </p>
               ))}
@@ -152,18 +151,18 @@ export default function PrivacyPolicy({ open, onClose }: Props) {
           {/* Sections */}
           {sections.map((section) => (
             <div key={section.title}>
-              <h3 className="text-lg sm:text-xl font-semibold text-white mb-3">
+              <h3 className="text-lg sm:text-xl font-semibold text-slate-900 mb-3">
                 {section.title}
               </h3>
-              <div className="text-sm sm:text-base text-gray-400 leading-relaxed whitespace-pre-line">
+              <div className="text-sm sm:text-base text-slate-600 leading-relaxed whitespace-pre-line">
                 {section.content}
               </div>
               {section.subsections && (
-                <div className="mt-4 space-y-4 pl-4 border-l-2 border-white/[0.06]">
+                <div className="mt-4 space-y-4 pl-4 border-l-2 border-slate-200">
                   {section.subsections.map((sub) => (
                     <div key={sub.subtitle}>
-                      <h4 className="text-base font-medium text-gray-200 mb-2">{sub.subtitle}</h4>
-                      <div className="text-sm sm:text-base text-gray-400 leading-relaxed whitespace-pre-line">
+                      <h4 className="text-base font-medium text-slate-700 mb-2">{sub.subtitle}</h4>
+                      <div className="text-sm sm:text-base text-slate-500 leading-relaxed whitespace-pre-line">
                         {sub.text}
                       </div>
                     </div>
@@ -175,9 +174,9 @@ export default function PrivacyPolicy({ open, onClose }: Props) {
         </div>
 
         {/* Footer */}
-        <div className="sticky bottom-0 bg-dark-light/95 backdrop-blur-xl border-t border-white/[0.06] px-6 sm:px-10 py-5 flex flex-col sm:flex-row items-center justify-between gap-4 rounded-b-3xl">
-          <p className="text-xs text-gray-500">
-            © {new Date().getFullYear()} Crex24x7. All rights reserved.
+        <div className="sticky bottom-0 bg-white/95 backdrop-blur-xl border-t border-slate-100 px-6 sm:px-10 py-5 flex flex-col sm:flex-row items-center justify-between gap-4 rounded-b-3xl">
+          <p className="text-xs text-slate-400">
+            © {new Date().getFullYear()} ApeX Enterprise. All rights reserved.
           </p>
           <button
             onClick={onClose}

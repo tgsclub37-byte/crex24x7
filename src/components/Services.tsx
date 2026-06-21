@@ -10,7 +10,8 @@ const services = [
     title: "Custom Software Development",
     desc: "Tailored applications designed from the ground up to meet your unique business requirements and workflows.",
     gradient: "from-blue-500 to-indigo-600",
-    bgGlow: "bg-blue-500/10",
+    bgLight: "bg-blue-50",
+    textColor: "text-blue-600",
   },
   {
     icon: (
@@ -21,7 +22,8 @@ const services = [
     title: "Cloud Infrastructure",
     desc: "Scalable, resilient cloud architectures on AWS, Azure, and GCP with 99.99% uptime guarantee.",
     gradient: "from-cyan-500 to-teal-500",
-    bgGlow: "bg-cyan-500/10",
+    bgLight: "bg-cyan-50",
+    textColor: "text-cyan-600",
   },
   {
     icon: (
@@ -32,7 +34,8 @@ const services = [
     title: "Data Analytics & AI",
     desc: "Transform raw data into actionable insights with machine learning and advanced analytics solutions.",
     gradient: "from-purple-500 to-pink-500",
-    bgGlow: "bg-purple-500/10",
+    bgLight: "bg-purple-50",
+    textColor: "text-purple-600",
   },
   {
     icon: (
@@ -43,7 +46,8 @@ const services = [
     title: "Mobile Applications",
     desc: "Native and cross-platform mobile apps that deliver seamless experiences on iOS and Android.",
     gradient: "from-orange-500 to-red-500",
-    bgGlow: "bg-orange-500/10",
+    bgLight: "bg-orange-50",
+    textColor: "text-orange-600",
   },
   {
     icon: (
@@ -54,7 +58,8 @@ const services = [
     title: "Cybersecurity",
     desc: "Comprehensive security audits, penetration testing, and continuous monitoring to protect your assets.",
     gradient: "from-emerald-500 to-green-600",
-    bgGlow: "bg-emerald-500/10",
+    bgLight: "bg-emerald-50",
+    textColor: "text-emerald-600",
   },
   {
     icon: (
@@ -65,7 +70,8 @@ const services = [
     title: "IT Consulting",
     desc: "Strategic technology consulting to optimize processes and accelerate your digital transformation journey.",
     gradient: "from-amber-500 to-yellow-500",
-    bgGlow: "bg-amber-500/10",
+    bgLight: "bg-amber-50",
+    textColor: "text-amber-600",
   },
 ];
 
@@ -83,24 +89,24 @@ export default function Services() {
   }, []);
 
   return (
-    <section id="services" className="relative py-24 sm:py-32 bg-dark-light overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
-      <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-accent/5 rounded-full blur-[120px]" />
+    <section id="services" className="relative py-24 sm:py-32 bg-slate-50 overflow-hidden">
+      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-slate-200 to-transparent" />
+      <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-cyan-50 rounded-full blur-[120px]" />
 
       <div ref={ref} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className={`text-center max-w-3xl mx-auto mb-16 ${visible ? "animate-fade-in-up" : "opacity-0"}`}>
-          <span className="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-widest text-primary-light bg-primary/10 rounded-full mb-4">
+          <span className="inline-block px-3 py-1 text-xs font-semibold uppercase tracking-widest text-primary bg-indigo-50 rounded-full mb-4">
             Our Services
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">
             Solutions That{" "}
-            <span className="bg-gradient-to-r from-primary-light to-accent bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
               Scale
             </span>{" "}
             With You
           </h2>
-          <p className="mt-6 text-gray-400 text-lg leading-relaxed">
+          <p className="mt-6 text-slate-500 text-lg leading-relaxed">
             From concept to deployment and beyond, we offer comprehensive
             technology services designed to accelerate your business growth.
           </p>
@@ -111,30 +117,25 @@ export default function Services() {
           {services.map((s, i) => (
             <div
               key={s.title}
-              className={`group relative p-8 rounded-2xl bg-white/[0.02] border border-white/[0.06] hover:border-white/[0.12] transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl ${
+              className={`group relative p-8 rounded-2xl bg-white border border-slate-100 shadow-sm hover:shadow-xl hover:border-indigo-100 transition-all duration-500 hover:-translate-y-2 ${
                 visible ? "animate-fade-in-up" : "opacity-0"
               }`}
               style={{ animationDelay: `${i * 0.1}s` }}
             >
-              {/* Hover glow */}
-              <div className={`absolute inset-0 ${s.bgGlow} opacity-0 group-hover:opacity-100 rounded-2xl transition-opacity duration-500 blur-xl`} />
-
-              <div className="relative z-10">
-                <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${s.gradient} flex items-center justify-center text-white shadow-lg mb-6`}>
-                  {s.icon}
-                </div>
-                <h3 className="text-xl font-semibold text-white mb-3">
-                  {s.title}
-                </h3>
-                <p className="text-gray-400 leading-relaxed text-sm">
-                  {s.desc}
-                </p>
-                <div className="mt-6 flex items-center gap-2 text-sm font-medium text-gray-500 group-hover:text-primary-light transition-colors">
-                  Learn more
-                  <svg className="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                  </svg>
-                </div>
+              <div className={`w-14 h-14 rounded-2xl ${s.bgLight} flex items-center justify-center ${s.textColor} shadow-sm mb-6`}>
+                {s.icon}
+              </div>
+              <h3 className="text-xl font-semibold text-slate-800 mb-3">
+                {s.title}
+              </h3>
+              <p className="text-slate-500 leading-relaxed text-sm">
+                {s.desc}
+              </p>
+              <div className="mt-6 flex items-center gap-2 text-sm font-medium text-slate-400 group-hover:text-primary transition-colors">
+                Learn more
+                <svg className="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
               </div>
             </div>
           ))}

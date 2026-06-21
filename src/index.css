@@ -6,9 +6,9 @@
   --color-primary-dark: #3730A3;
   --color-accent: #06B6D4;
   --color-accent-light: #22D3EE;
-  --color-dark: #0F172A;
-  --color-dark-light: #1E293B;
-  --color-surface: #1E293B;
+  --color-dark: #ffffff;
+  --color-dark-light: #f8fafc;
+  --color-surface: #f1f5f9;
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
@@ -28,8 +28,8 @@
 }
 
 @keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px rgba(99, 102, 241, 0.3); }
-  50% { box-shadow: 0 0 40px rgba(99, 102, 241, 0.6); }
+  0%, 100% { box-shadow: 0 0 20px rgba(99, 102, 241, 0.2); }
+  50% { box-shadow: 0 0 40px rgba(99, 102, 241, 0.4); }
 }
 
 @keyframes slide-in-left {
@@ -87,6 +87,8 @@ html {
 
 body {
   font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #1e293b;
 }
 
 /* Custom scrollbar */
@@ -94,7 +96,7 @@ body {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #0F172A;
+  background: #f1f5f9;
 }
 ::-webkit-scrollbar-thumb {
   background: #4F46E5;
